@@ -74,5 +74,32 @@
         }
       ]
     }
+  },
+  {
+    "id": "tpl_1797012530205",
+    "name": "BIM SP+ delivery",
+    "updated": "2026-12-11T18:08:50.205Z",
+    "data": {
+      "type": "deliverables",
+      "brand": "passPlus",
+      "projectName": "Crest",
+      "projectNameColor": "#FFFFFF",
+      "headerTitle": "Smarter Ways to Explore Your BIM Projects",
+      "heroImage": null,
+      "buttonUrl": "https://resources.web.3dves.app/",
+      "body": "Hello,\n\nWe are pleased to inform you that the **BIM products are now available for download.** You can access the model through the project portal using the website link and password provided below.\nIf you have any questions, need assistance or training, please don’t hesitate to contact your Sigler sales representative. You will find the following deliverables: ",
+      "sections": [
+        {
+          "title": "Credentials",
+          "text": "User: crest\nPassword: Crest2026$",
+          "icon": "https://raw.githubusercontent.com/DiegoFranco77/Email-assets/main/icons/icon-c6bc8cfb.png"
+        },
+        {
+          "title": "Pending",
+          "text": "\nProvide the email address to be included in the Revit project as a cloud administrator for ACC/Forma.",
+          "icon": "https://raw.githubusercontent.com/DiegoFranco77/Email-assets/main/icons/icon-80849ebc.png"
+        }
+      ]
+    }
   }
 ]
